@@ -1,88 +1,38 @@
-# Odoo_Book_store
-BOOKSTORE MODULE - ODOO 17
-==========================
+# Bookstore Management — Odoo 17
 
-📦 MODULE NAME: book_store  
-🛠️ Version: 1.0  
-📚 Description: A fully functional bookstore management system for Odoo 17.
+An Odoo add-on for managing bookstore inventory, authors, genres and reporting.
 
------------------------------------------------------
-✅ FEATURES
------------------------------------------------------
-- Book management (title, author, publisher, ISBN, price, stock, genres, cover image)
-- Book age auto-computation
-- Archive books manually or automatically (scheduler)
-- Wizard to add authors quickly from book form
-- Genre assignment (many-to-many)
-- Chatter integration (track changes in stock, price, publish date, etc.)
-- Activities & automated notifications (e.g., reorder reminders)
-- Reporting menu: Book Summary with filters
-- Kanban view with cover image & age color-coded badges
-- Unit tests included (book age, archiving, wizard)
-- Demo data for quick testing
+## Features
 
------------------------------------------------------
-🧩 DEPENDENCIES
------------------------------------------------------
-- Python 3.10+
-- Odoo 17.0
-- PostgreSQL (configured and running)
-- Wkhtmltopdf (for PDF report support)
+- Book records with author, publisher, ISBN, price, stock, genres and cover image
+- Automatic book-age calculation and scheduled archiving
+- Author creation wizard and many-to-many genre assignment
+- Chatter, change tracking and automated activities
+- Book summary reports and Kanban, list and form views
+- Documented unit tests and demo data
 
------------------------------------------------------
-🚀 INSTALLATION
------------------------------------------------------
-1. Clone or copy the module into your Odoo addons directory:
-   `odoo/addons/book_store`
-2. Ensure your `odoo.conf` file includes the correct addons path
-3. Restart the Odoo server:
-  `python odoo/odoo-bin -c odoo.conf`
-4. Upgrade the module:
-   `python odoo/odoo-bin -c odoo.conf -u book_store`
-5. Login to Odoo UI at:
-    http://localhost:8069
-   
------------------------------------------------------
-🧭 USAGE
------------------------------------------------------
-▶ Book Management:
+## Requirements
 
-Menu: Book Store → Books → Manage Books
+- Odoo 17 and Python 3.10+
+- PostgreSQL
+- wkhtmltopdf for PDF reporting
 
-Views: Kanban, Tree, Form
+## Installation
 
-▶ Add New Book:
+1. Clone this repository and extract `book_store.zip`.
+2. Place the `book_store` module in your configured Odoo addons directory.
+3. Restart Odoo and update the Apps list.
+4. Install the module, or upgrade an existing installation using `python odoo/odoo-bin -c odoo.conf -u book_store`.
+5. Open http://localhost:8069 and navigate to Book Store.
 
-Click “Create”
+## Usage
 
-Fill in details (name, author, genre, price, etc.)
+Use **Book Store → Books → Manage Books** to maintain inventory and **Book Store → Reports → Book Summary** to filter reports by genre, stock and age. The original documentation describes low-stock reminders, archive notifications and an author creation wizard.
 
-Use "Add New Author" button if author doesn’t exist
+## Verification
 
-▶ Auto Archive:
+The features above are based on the original module documentation; the packaged add-on has not been independently executed during this documentation update.
 
-Books older than a set threshold are auto-archived (via scheduled action)
+## Contact
 
-▶ Reporting:
-
-Menu: Book Store → Reports → Book Summary
-
-Filter books by genre, stock, and age
-
-▶ Chatter & Tracking:
-
-On each book, track changes to price, stock, etc.
-
-Notifications appear in form chatter (bottom of form)
-
-▶ Activities:
-
-If stock is below 5 → activity is created
-
-If book is archived → manager is notified
-
------------------------------------------------------
-📞 SUPPORT
------------------------------------------------------
 Telegram: https://t.me/Justkaltsegaye
-
